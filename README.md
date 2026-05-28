@@ -1,7 +1,5 @@
 # Liquidity & Resource Management Dashboard
 
-> **Prototype using 100% synthetic data — not a real trading system.**
-
 A production-style analytics dashboard for a global markets / trading floor
 resource management use case. Built with Python, Pandas, Plotly Dash, and
 Dash Bootstrap Components.
